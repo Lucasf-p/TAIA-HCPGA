@@ -1,0 +1,57 @@
+{
+  "name": "ag_final",
+  "instances": [
+    "instances/ClassicBenchmark/jobshop_la21",
+    "instances/ClassicBenchmark/jobshop_ft10",
+    "instances/ClassicBenchmark/jobshop_la26",
+    "instances/ClassicBenchmark/jobshop_la36",
+    "instances/ClassicBenchmark/jobshop_orb01",
+    "instances/ClassicBenchmark/jobshop_swv01"
+  ],
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "base": {
+    "mode": "ga",
+    "time_budget": 120,
+    "max_generations": 1000000,
+    "patience": 1000000,
+    "pop_size": 100,
+    "num_selected": 100,
+    "num_elites": 10,
+    "mutation_rate": 0.7,
+    "crossover_rate": 0.6,
+    "apply_crossover_rate": true,
+    "crossover": "original",
+    "num_crossover_points": 3,
+    "mutation": "swap",
+    "decoder": "semiativo",
+    "tournament_size": 5
+  },
+  "configs": {
+    "original": {},
+    "melhorado": {
+      "decoder": "ativo_lamarck",
+      "crossover": "pox"
+    },
+    "melhorado_mut_1.0": {
+      "decoder": "ativo_lamarck",
+      "crossover": "pox",
+      "mutation_rate": 1.0
+    }
+  },
+  "groups": {
+    "original_vs_melhorado": [
+      "original",
+      "melhorado"
+    ],
+    "mutacao": [
+      "melhorado",
+      "melhorado_mut_1.0"
+    ]
+  }
+}

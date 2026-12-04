@@ -1,0 +1,74 @@
+{
+  "name": "ag_ativo_piloto",
+  "instances": [
+    "instances/ClassicBenchmark/jobshop_la21",
+    "instances/ClassicBenchmark/jobshop_abz7",
+    "instances/ClassicBenchmark/jobshop_swv11"
+  ],
+  "seeds": [
+    1
+  ],
+  "base": {
+    "mode": "ga",
+    "time_budget": 20,
+    "max_generations": 1000000,
+    "patience": 1000000,
+    "pop_size": 100,
+    "num_selected": 100,
+    "num_elites": 10,
+    "mutation_rate": 0.7,
+    "crossover_rate": 0.6,
+    "apply_crossover_rate": true,
+    "crossover": "original",
+    "num_crossover_points": 3,
+    "mutation": "swap",
+    "decoder": "ativo",
+    "tournament_size": 5
+  },
+  "configs": {
+    "ativo": {},
+    "ativo_lamarck": {
+      "decoder": "ativo_lamarck"
+    },
+    "ativo_pox": {
+      "crossover": "pox"
+    },
+    "ativo_lamarck_pox": {
+      "decoder": "ativo_lamarck",
+      "crossover": "pox"
+    },
+    "ativo_mut_1.0": {
+      "mutation_rate": 1.0
+    },
+    "ativo_torneio_8": {
+      "tournament_size": 8
+    },
+    "ativo_cx_0.3": {
+      "crossover_rate": 0.3
+    }
+  },
+  "groups": {
+    "lamarck": [
+      "ativo",
+      "ativo_lamarck"
+    ],
+    "cruzamento": [
+      "ativo",
+      "ativo_pox",
+      "ativo_lamarck",
+      "ativo_lamarck_pox"
+    ],
+    "mutacao": [
+      "ativo",
+      "ativo_mut_1.0"
+    ],
+    "selecao": [
+      "ativo",
+      "ativo_torneio_8"
+    ],
+    "taxa_cruzamento": [
+      "ativo_cx_0.3",
+      "ativo"
+    ]
+  }
+}

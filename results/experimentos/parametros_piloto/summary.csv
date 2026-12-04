@@ -1,0 +1,25 @@
+status,error,best_makespan,instance,config,seed
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,base,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,base,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,elite_5,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,elite_5,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,elite_20,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,elite_20,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,mut_0.4,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,mut_0.4,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,mut_1.0,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,mut_1.0,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,cx_0.3,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,cx_0.3,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,cx_0.9,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,cx_0.9,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,pop_50,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,pop_50,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,pop_200,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,pop_200,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,pontos_1,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,pontos_1,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,pontos_5,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,pontos_5,2
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,original_sem_taxa,1
+erro,run_once.<locals>.prepare.<locals>.timed_observer() got an unexpected keyword argument 'num_generations',,jobshop_abz7,original_sem_taxa,2

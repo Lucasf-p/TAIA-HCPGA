@@ -1,0 +1,10 @@
+{
+  "name": "grade_selecao",
+  "instances": ["instances/ClassicBenchmark/jobshop_swv11"],
+  "seeds": [10, 11, 12],
+  "base": {"mode": "ga", "time_budget": 120, "num_selected": 90},
+  "grid": {
+    "tournament_size": [2, 5],
+    "num_elites": [10, 20]
+  }
+}

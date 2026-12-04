@@ -1,0 +1,22 @@
+{
+  "instance": "instances/ClassicBenchmark/jobshop_swv11",
+  "mode": "hcpga",
+  "time_budget": 300.0,
+  "seed": 10,
+  "output_dir": "results",
+  "split": 0.3,
+  "num_copies": 1,
+  "num_random": 30,
+  "pop_size": 100,
+  "max_generations": 1000,
+  "mutation_rate": 0.7,
+  "crossover_rate": 0.6,
+  "num_selected": 70,
+  "num_elites": 10,
+  "tournament_size": 5,
+  "patience": 3,
+  "best_makespan": 3487,
+  "cpsat_makespan": 3213,
+  "total_time": 122.17518210411072,
+  "generations": 200
+}

@@ -1,0 +1,78 @@
+{
+  "name": "ag_operadores",
+  "instances": [
+    "instances/ClassicBenchmark/jobshop_la21",
+    "instances/ClassicBenchmark/jobshop_abz7",
+    "instances/ClassicBenchmark/jobshop_swv11"
+  ],
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "base": {
+    "mode": "ga",
+    "time_budget": 120,
+    "max_generations": 1000000,
+    "patience": 1000000,
+    "pop_size": 100,
+    "num_selected": 100,
+    "num_elites": 10,
+    "mutation_rate": 0.7,
+    "crossover_rate": 0.6,
+    "apply_crossover_rate": true,
+    "crossover": "original",
+    "num_crossover_points": 3,
+    "mutation": "swap",
+    "decoder": "semiativo",
+    "tournament_size": 5
+  },
+  "configs": {
+    "base": {},
+    "mut_swap_dif": {
+      "mutation": "swap_diff"
+    },
+    "mut_insercao": {
+      "mutation": "insert"
+    },
+    "mut_inversao": {
+      "mutation": "inversion"
+    },
+    "decod_ativo": {
+      "decoder": "ativo"
+    },
+    "torneio_2": {
+      "tournament_size": 2
+    },
+    "cx_0.9": {
+      "crossover_rate": 0.9
+    }
+  },
+  "groups": {
+    "tipo_mutacao": [
+      "base",
+      "mut_swap_dif",
+      "mut_insercao",
+      "mut_inversao"
+    ],
+    "decodificador": [
+      "base",
+      "decod_ativo"
+    ],
+    "pressao_selecao": [
+      "torneio_2",
+      "base"
+    ],
+    "taxa_cruzamento": [
+      "base",
+      "cx_0.9"
+    ]
+  }
+}

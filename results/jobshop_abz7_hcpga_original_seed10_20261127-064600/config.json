@@ -1,0 +1,23 @@
+{
+  "instance": "instances/ClassicBenchmark/jobshop_abz7",
+  "mode": "hcpga",
+  "time_budget": 300,
+  "seed": 10,
+  "output_dir": "results",
+  "split": 0.3,
+  "num_copies": 1,
+  "num_random": 30,
+  "pop_size": 100,
+  "max_generations": 1000,
+  "mutation_rate": 0.7,
+  "crossover_rate": 0.6,
+  "crossover": "original",
+  "num_selected": 70,
+  "num_elites": 10,
+  "tournament_size": 5,
+  "patience": 3,
+  "best_makespan": 666,
+  "cpsat_makespan": 666,
+  "total_time": 106.60183930397034,
+  "generations": 200
+}

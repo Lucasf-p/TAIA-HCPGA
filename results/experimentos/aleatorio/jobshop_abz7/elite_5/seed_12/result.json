@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "best_makespan": 761,
+  "cpsat_makespan": null,
+  "total_time": 120.05288505554199,
+  "generations": 939,
+  "instance": "jobshop_abz7",
+  "config": "elite_5",
+  "seed": 12,
+  "params": {
+    "mode": "ga",
+    "time_budget": 120,
+    "split": 0.3,
+    "num_copies": 1,
+    "num_random": 30,
+    "pop_size": 100,
+    "max_generations": 1000000,
+    "mutation_rate": 0.7,
+    "crossover_rate": 0.6,
+    "crossover": "original",
+    "local_search": "none",
+    "ls_rate": 0.1,
+    "ls_steps": 50,
+    "num_crossover_points": 3,
+    "apply_crossover_rate": true,
+    "num_selected": 100,
+    "num_elites": 5,
+    "tournament_size": 5,
+    "patience": 1000000
+  },
+  "code_version": "9212f78db791"
+}

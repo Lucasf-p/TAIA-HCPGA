@@ -1,0 +1,4 @@
+status,best_makespan,cpsat_makespan,total_time,generations,instance,config,seed,code_version
+ok,3212,3212,101.72472310066223,200,jobshop_swv11,base,10,9212f78db791
+ok,3212,3212,101.74760818481445,200,jobshop_swv11,mut_0.3,10,9212f78db791
+ok,3212,3212,102.40888524055481,200,jobshop_swv11,mut_1.0,10,9212f78db791

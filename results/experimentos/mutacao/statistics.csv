@@ -1,0 +1,4 @@
+instance,config,n,mean,std,median,best,worst,mean_generations,paired_n,mean_diff,wins,ties,losses
+jobshop_swv11,base,1,3212.0,,3212.0,3212,3212,200.0,,,,,
+jobshop_swv11,mut_0.3,1,3212.0,,3212.0,3212,3212,200.0,1.0,0.0,0.0,1.0,0.0
+jobshop_swv11,mut_1.0,1,3212.0,,3212.0,3212,3212,200.0,1.0,0.0,0.0,1.0,0.0

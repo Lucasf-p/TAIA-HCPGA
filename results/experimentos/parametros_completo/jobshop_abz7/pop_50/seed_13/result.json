@@ -1,0 +1,27 @@
+{
+  "status": "ok",
+  "best_makespan": 690,
+  "cpsat_makespan": 665,
+  "total_time": 300.17683362960815,
+  "generations": 3241,
+  "instance": "jobshop_abz7",
+  "config": "pop_50",
+  "seed": 13,
+  "params": {
+    "mode": "hcpga",
+    "time_budget": 300,
+    "split": 0.3,
+    "num_copies": 1,
+    "num_random": 15,
+    "pop_size": 50,
+    "max_generations": 1000000,
+    "mutation_rate": 0.7,
+    "crossover_rate": 0.6,
+    "num_crossover_points": 3,
+    "apply_crossover_rate": false,
+    "num_selected": 50,
+    "num_elites": 10,
+    "tournament_size": 5,
+    "patience": 1000000
+  }
+}

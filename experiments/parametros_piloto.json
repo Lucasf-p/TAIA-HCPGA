@@ -1,0 +1,41 @@
+{
+  "name": "parametros_piloto",
+  "instances": ["instances/ClassicBenchmark/jobshop_abz7"],
+  "seeds": [1, 2],
+  "base": {
+    "mode": "hcpga",
+    "time_budget": 60,
+    "split": 0.3,
+    "max_generations": 1000000,
+    "patience": 1000000,
+    "pop_size": 100,
+    "num_selected": 100,
+    "num_random": 30,
+    "num_elites": 10,
+    "mutation_rate": 0.7,
+    "crossover_rate": 0.6,
+    "apply_crossover_rate": true,
+    "num_crossover_points": 3
+  },
+  "configs": {
+    "base": {},
+    "elite_5": {"num_elites": 5},
+    "elite_20": {"num_elites": 20},
+    "mut_0.4": {"mutation_rate": 0.4},
+    "mut_1.0": {"mutation_rate": 1.0},
+    "cx_0.3": {"crossover_rate": 0.3},
+    "cx_0.9": {"crossover_rate": 0.9},
+    "pop_50": {"pop_size": 50, "num_selected": 50, "num_random": 15},
+    "pop_200": {"pop_size": 200, "num_selected": 200, "num_random": 60},
+    "pontos_1": {"num_crossover_points": 1},
+    "pontos_5": {"num_crossover_points": 5},
+    "original_sem_taxa": {"apply_crossover_rate": false}
+  },
+  "groups": {
+    "elitismo": ["elite_5", "base", "elite_20"],
+    "mutacao": ["mut_0.4", "base", "mut_1.0"],
+    "cruzamento": ["cx_0.3", "base", "cx_0.9", "original_sem_taxa"],
+    "populacao": ["pop_50", "base", "pop_200"],
+    "pontos_crossover": ["pontos_1", "base", "pontos_5"]
+  }
+}

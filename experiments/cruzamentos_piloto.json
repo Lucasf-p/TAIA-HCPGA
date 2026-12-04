@@ -1,0 +1,17 @@
+{
+  "name": "cruzamentos_piloto",
+  "instances": ["instances/ClassicBenchmark/jobshop_abz7"],
+  "seeds": [1],
+  "base": {
+    "mode": "hcpga",
+    "time_budget": 60,
+    "max_generations": 1000000,
+    "patience": 1000000,
+    "num_selected": 100
+  },
+  "configs": {
+    "original": {"crossover": "original"},
+    "pox": {"crossover": "pox"},
+    "jbx": {"crossover": "jbx"}
+  }
+}
